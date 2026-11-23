@@ -46,7 +46,7 @@ function Home() {
           </a>
 
           <a
-            href={`${import.meta.env.BASE_URL}QA-Engineer-Indri-Puspita-Rini.pdf`}
+            href={`${import.meta.env.BASE_URL}QA_Engineer_Indri_Puspita_Rini.pdf`}
             className="button-secondary"
             download="QA-Engineer-Indri-Puspita-Rini.pdf"
           >
