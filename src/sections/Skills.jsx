@@ -1,12 +1,177 @@
-import SkillsComponent from '../components/SkillsComponent.jsx'
 
+const skillCategories = [
+  {
+    number: "01",
+    title: "Testing Types",
+    color: "#A8182E",
+    tags: [
+      "API Testing",
+      "End-to-End Testing",
+      "Exploratory Testing",
+      "Functional Testing",
+      "Manual Testing",
+      "Regression Testing",
+      "Re-testing",
+      "Smoke Testing",
+      "Sanity Testing",
+      "User Acceptance Testing (UAT)",
+    ],
+  },
+  {
+    number: "02",
+    title: "Tools and Platforms",
+    color: "#A8182E",
+    tags: [
+      "Confluence",
+      "Chrome DevTools",
+      "Fiddler",
+      "Google Docs",
+      "Google Sheets",
+      "JIRA",
+      "Postman",
+      "QMetry (Test Management",
+      "Swagger"
+    ],
+  },
+  {
+    number: "03",
+    title: "Methodologies",
+    color: "#A8182E",
+    tags: [
+      "Agile",
+      "Scrum",
+      "Behavior-Driven Development (BDD)", 
+      "Software Development Life Cycle (SDLC)", 
+      "Software Testing Life Cycle (STLC)"],
+  },
+  {
+    number: "04",
+    title: "Documentation",
+    color: "#5E9B80",
+    tags: [
+      "Test Cases",
+      "Test Plans",
+      "Test Reports",
+      "User Manuals",
+      "QA Guidelines",
+    ],
+  },
+  {
+    number: "05",
+    title: "AI Tools",
+    color: "#5E9B80",
+    tags: ["Claude AI"],
+  },
+  {
+    number: "06",
+    title: "Domain Knowledge",
+    color: "#5E9B80",
+    tags: [
+      "FinTech (Open Finance)",
+      "Gaming Backend Services",
+    ],
+  },
+  {
+    number: "07",
+    title: "Platform Experience",
+    color: "#C08089",
+    tags: ["Web Applications", "Mobile Applications"],
+  },
+  {
+    number: "08",
+    title: "Soft Skills",
+    color: "#C08089",
+    tags: [
+      "Adaptability",
+      "Cross-team Collaboration",
+      "Client Communication",
+      "Knowledge Sharing",
+      "Mentorship",
+      "Remote Collaboration",
+      "Teamwork",
+      "Problem Solving"
+    ],
+  },
+  {
+    number: "09",
+    title: "Languages",
+    color: "#C08089",
+    tags: ["Bahasa Indonesia (Indonesian) (Native Proficiency)", "English (Professional Working Proficiency"],
+  },
+];
 
-function Skills(){
-  return(
+function SkillCard({ number, title, color, tags }) {
+  return (
+    <div className="skill-card" style={{"--skill-accent": color}}>
+      <div className="skill-card-heading">
+        <span
+          className="skill-number"
+          style={{ color }}
+        >
+          {number}
+        </span>
 
-    <SkillsComponent />
+        <h3>{title}</h3>
+      </div>
 
-  )
+      <div className="skill-tags">
+        {tags.map((tag) => (
+          <span className="skill-tag" key={tag}>
+            {tag}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function Skills() {
+  return (
+    <section id="skills" className="skills-section">
+      <div className="skills-container">
+
+        <div className="section-heading">
+          <p className="section-label">MY SKILLS</p>
+          <h2>Skills & Expertise</h2>
+          <p>
+            A summary of my technical capabilities,
+            soft skills, and domain knowledge.
+          </p>
+        </div>
+
+        <div className="skills-grid">
+          {skillCategories.map((skill) => (
+            <SkillCard
+              key={skill.number}
+              {...skill}
+            />
+          ))}
+        </div>
+
+        <div className="developing-card">
+          <p className="developing-label">
+            CURRENTLY DEVELOPING
+          </p>
+
+          <h3>Test Automation</h3>
+
+          <div className="skill-tags">
+            {["Python", "Playwright", "Pytest", "Github Actions"].map((tag) => (
+              <span className="skill-tag" key={tag}>
+                {tag}
+              </span>
+            ))}
+          </div>
+
+          <p className="developing-description">
+            Currently expanding my skills in test automation
+            using Playwright with Python, Pytest, and Github Actions.
+          </p>
+        </div>
+
+      </div>
+    </section>
+  );
 }
 
 export default Skills;

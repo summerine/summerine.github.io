@@ -879,27 +879,33 @@ a:focus-visible {
 
 
 
-/* =========================
+
+
+/* =================================
    SKILLS SECTION
-========================= */
+================================= */
 
 .skills-section {
+  width: 100%;
   padding: 100px 24px;
-  border-bottom: 1px solid var(--border);
+
+  /* Keep the existing website background visible */
+  background: transparent;
 }
 
 .skills-container {
   width: 100%;
-  max-width: 900px;
+  max-width: 1100px;
   margin: 0 auto;
 }
 
-.skills-header {
-  margin-bottom: 48px;
+/* SECTION HEADING */
+
+.section-heading {
+  margin-bottom: 40px;
 }
 
-.skills-header .section-label,
-.learning-label {
+.section-label .section-label{
   color: var(--accent-light);
   font-size: 12px;
   font-weight: 600;
@@ -907,164 +913,230 @@ a:focus-visible {
   margin-bottom: 12px;
 }
 
-.skills-header h2 {
+.section-heading h2 {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
   font-size: 34px;
   font-weight: 600;
   margin-bottom: 12px;
 }
 
-.skills-intro {
-  max-width: 600px;
+.section-heading p:last-child {
+  max-width: 650px;
+  color: var(--text-secondary);
   font-size: 15px;
+  line-height: 1.7;
 }
 
-/* Dossier entries */
-.skills-dossier {
-  border-top: 1px solid var(--border);
-}
+/* 3 x 3 GRID */
 
-.dossier-entry {
+.skills-grid {
   display: grid;
-  grid-template-columns: 210px 1fr;
-  gap: 28px;
-  padding: 28px 0;
-  border-bottom: 1px solid var(--border);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
 }
 
-.dossier-heading {
+/* SKILL CARDS */
+
+.skill-card {
+  min-width: 0;
+  padding: 22px;
+
+  /* Reuse the existing website surface colour */
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+
   display: flex;
-  align-items: flex-start;
-  gap: 14px;
+  flex-direction: column;
+  gap: 18px;
+
+  transition: border-color 0.3s ease;
 }
 
-.dossier-number {
-  color: var(--category-accent);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  padding-top: 4px;
+.skill-card:hover {
+  border-color: var(--skill-accent);
 }
 
-.dossier-heading h3 {
-  font-family: var(--font-body);
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.5;
-}
+/* CATEGORY NUMBER AND HEADING */
 
-/* Individual skill borders */
-.skill-list {
+.skill-card-heading {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   gap: 10px;
 }
 
-.skill-item {
+.skill-number {
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Keep individual number colours in Skills.jsx */
+
+.skill-card-heading h3 {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* SKILL TAGS */
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 400;
   display: inline-flex;
   align-items: center;
-  padding: 7px 11px;
+  padding: 6px 9px;
+
+  /* No additional background colour */
+  background: transparent;
   border: 1px solid var(--border);
   border-radius: 3px;
+
   color: var(--text-secondary);
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 1.5;
+
+  transition:
+    border-color 0.3s ease,
+    color 0.3s ease;
+    background-color:  0.3 ease;
+}
+
+.skill-tag:hover {
+  color: var(--skill-accent);
+  border-color: var(--skill-accent);
+  background-color: color-mix(in 
+  srgb, var(--skill-accent) 12%,
+  transparent);
+}
+
+/* CURRENTLY DEVELOPING */
+
+.developing-tags{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 28px;
+}
+
+.developing-tag {
+  padding: 7px 13px;
+  color: #F2DCDD;
+  background: rgba(209, 25, 30, 0.16);
+  border: 1px solid rgba(209, 25, 30, 0.55);
+  border-radius: 6px;
   font-size: 13px;
-  line-height: 1.4;
-  transition: border-color 0.2s ease, color 0.2s ease;
+  line-height: 1.5;
+  transition: background 0.3s ease, border-color 0.3s ease;
 }
 
-.skill-item:hover {
-  border-color: var(--category-accent, var(--accent));
-  color: var(--text-primary);
+.developing-tag:hover {
+  background: rgba(209, 25, 30, 0.28);
+  border-color: #D1191E;
 }
 
-/* Category accents (lightened so they stay readable on the dark background) */
-.dossier-red {
-  --category-accent: #D1191E;
-}
-
-.dossier-muted-rose {
-  --category-accent: #C08089;
-}
-
-.dossier-green {
-  --category-accent: #5E9B80;
-}
-
-.dossier-amber {
-  --category-accent: #E69B2E;
-}
-
-.dossier-purple {
-  --category-accent: #9B7BC9;
-}
-
-.dossier-plum {
-  --category-accent: #C0689F;
-}
-
-.dossier-burnt-copper {
-  --category-accent: #C17A52;
-}
-
-.dossier-antique-gold {
-  --category-accent: #C5A45E;
-}
-
-.dossier-soft-lavender {
-  --category-accent: #A58BBE;
-}
-
-/* Currently developing */
-.learning-dossier {
-  margin-top: 40px;
-  padding: 28px;
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
+.developing-card {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  /* Same surface as the other cards */
   background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 5px;
 }
 
-.learning-dossier .learning-label {
+.developing-label {
+  color: var(--accent-light);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  margin-bottom: 8px;
+}
+
+.developing-card h3 {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 600;
   margin-bottom: 14px;
 }
 
-.learning-dossier h3 {
-  font-family: var(--font-body);
-  font-size: 18px;
-  font-weight: 600;
-  margin-bottom: 18px;
+.developing-card .skill-tags{
+  margin-bottom: 20px;
 }
 
-.learning-dossier .skill-item {
-  border-color: var(--accent);
+.developing-description {
+  margin: 0;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+  max-width: 650px;
 }
 
-.learning-description {
-  margin-top: 18px;
-  max-width: 800px;
-  font-size: 14px;
+.developing-description .developing-card{
+  margin-top: 0;
 }
 
+.skills-section {
+  width: 100%;
+  padding: 100px 24px;
+  background: transparent;
+  border-bottom: 1px solid var(--border);
+}
 
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
 
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 
-
-/* Responsive layout */
-@media (max-width: 650px) {
+@media (max-width: 600px) {
   .skills-section {
-    padding: 72px 20px;
+    padding: 70px 20px;
   }
 
-  .skills-header h2 {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .skill-card {
+    padding: 20px;
+  }
+
+  .developing-card {
+    padding: 20px;
+  }
+
+  .section-heading h2{
     font-size: 29px;
   }
 
-  .dossier-entry {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 24px 0;
+  .section-card-heading h3{
+    font-size: 15px;
   }
 
-  .learning-dossier {
-    padding: 22px;
+  .skill-tag{
+    font-size: 12px;
   }
 }
 
