@@ -3,7 +3,8 @@ const skillCategories = [
   {
     number: "01",
     title: "Testing Types",
-    color: "#A8182E",
+    color: "#C17A89",
+    hoverColor: "#D99AA5",
     tags: [
       "API Testing",
       "End-to-End Testing",
@@ -20,7 +21,8 @@ const skillCategories = [
   {
     number: "02",
     title: "Tools and Platforms",
-    color: "#A8182E",
+    color: "#C17A89",
+    hoverColor: "#D99AA5",
     tags: [
       "Confluence",
       "Chrome DevTools",
@@ -36,7 +38,8 @@ const skillCategories = [
   {
     number: "03",
     title: "Methodologies",
-    color: "#A8182E",
+    color: "#C17A89",
+    hoverColor: "#D99AA5",
     tags: [
       "Agile",
       "Scrum",
@@ -47,7 +50,8 @@ const skillCategories = [
   {
     number: "04",
     title: "Documentation",
-    color: "#5E9B80",
+    color: "#91B8B8",
+    hoverColor: "#BEDAD6",
     tags: [
       "Test Cases",
       "Test Plans",
@@ -59,13 +63,15 @@ const skillCategories = [
   {
     number: "05",
     title: "AI Tools",
-    color: "#5E9B80",
+    color: "#91B8B8",
+    hoverColor: "#BEDAD6",
     tags: ["Claude AI"],
   },
   {
     number: "06",
     title: "Domain Knowledge",
-    color: "#5E9B80",
+    color: "#91B8B8",
+    hoverColor: "#BEDAD6",
     tags: [
       "FinTech (Open Finance)",
       "Gaming Backend Services",
@@ -74,13 +80,15 @@ const skillCategories = [
   {
     number: "07",
     title: "Platform Experience",
-    color: "#C08089",
+    color: "#C17A89",
+    hoverColor: "#D99AA5",
     tags: ["Web Applications", "Mobile Applications"],
   },
   {
     number: "08",
     title: "Soft Skills",
-    color: "#C08089",
+    color: "#C17A89",
+    hoverColor: "#D99AA5",
     tags: [
       "Adaptability",
       "Cross-team Collaboration",
@@ -95,14 +103,17 @@ const skillCategories = [
   {
     number: "09",
     title: "Languages",
-    color: "#C08089",
+    color: "#C17A89",
+    hoverColor: "#D99AA5",
     tags: ["Bahasa Indonesia (Indonesian) (Native Proficiency)", "English (Professional Working Proficiency"],
   },
 ];
 
-function SkillCard({ number, title, color, tags }) {
+function SkillCard({ number, title, color, tags, hoverColor }) {
   return (
-    <div className="skill-card" style={{"--skill-accent": color}}>
+    <div className="skill-card" 
+      style={{"--skill-accent": color, 
+      "--skill-accent-hover": hoverColor }}>
       <div className="skill-card-heading">
         <span
           className="skill-number"

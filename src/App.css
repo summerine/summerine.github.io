@@ -275,8 +275,8 @@
 }
 
 .button-primary:hover {
-  background: var(--accent-light);
-  border-color: var(--accent-light);
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
   transform: translateY(-2px);
 }
 
@@ -287,8 +287,8 @@
 }
 
 .button-secondary:hover {
-  border-color: var(--accent-light);
-  color: var(--accent-light);
+  border-color: var(--accent);
+  color: var(--accent);
   transform: translateY(-2px);
 }
 
@@ -888,6 +888,7 @@ a:focus-visible {
 .skills-section {
   width: 100%;
   padding: 100px 24px;
+  border-bottom: 1px solid var(--border);
 
   /* Keep the existing website background visible */
   background: transparent;
@@ -905,7 +906,7 @@ a:focus-visible {
   margin-bottom: 40px;
 }
 
-.section-label .section-label{
+.section-label {
   color: var(--accent-light);
   font-size: 12px;
   font-weight: 600;
@@ -993,7 +994,6 @@ a:focus-visible {
 
 .skill-tag {
   font-size: 13px;
-  line-height: 1.6;
   font-weight: 400;
   display: inline-flex;
   align-items: center;
@@ -1016,11 +1016,12 @@ a:focus-visible {
 }
 
 .skill-tag:hover {
-  color: var(--skill-accent);
-  border-color: var(--skill-accent);
+  color: var(--skill-accent-hover);
+  border-color: var(--skill-accent-hover);
   background-color: color-mix(in 
-  srgb, var(--skill-accent) 12%,
+  srgb, var(--skill-accent) 15%,
   transparent);
+  cursor: default;
 }
 
 /* CURRENTLY DEVELOPING */
@@ -1092,13 +1093,6 @@ a:focus-visible {
   margin-top: 0;
 }
 
-.skills-section {
-  width: 100%;
-  padding: 100px 24px;
-  background: transparent;
-  border-bottom: 1px solid var(--border);
-}
-
 /* =================================
    RESPONSIVE DESIGN
 ================================= */
@@ -1135,9 +1129,6 @@ a:focus-visible {
     font-size: 15px;
   }
 
-  .skill-tag{
-    font-size: 12px;
-  }
 }
 
 
@@ -1484,8 +1475,7 @@ a:focus-visible {
 }
 
 .project-card:hover {
-  border-color: var(--accent);
-  background: var(--surface-hover);
+  border-color: var(--accent-green-hover);
 }
 
 /* Card Header */

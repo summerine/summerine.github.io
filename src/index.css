@@ -1,7 +1,4 @@
 
-/* =================================
-   1. DESIGN TOKENS
-================================= */
 
 
 /* =================================
@@ -10,38 +7,38 @@
 
 /* DARK THEME */
 
+
 :root,
 [data-theme="dark"] {
   /* Backgrounds */
-  --background: #0A0A0C;
-  --surface: #121215;
-  --surface-hover: #333538;
+  --background: #28364D;
+  --surface: #3D526D;
+  --surface-hover: #71899E;
 
   /* Primary accents */
-  --accent: #9E0B0F;
-  --accent-light: #D1191E;
-  --accent-muted: #333538;
+  --accent: #C17A89;
+  --accent-light: #D99AA5;
+  --accent-muted: #829BAE;
 
   /* Secondary accents */
-  --accent-warm: #D9481E;
-  --accent-amber: #E69B2E;
-  --accent-gold: #D4AF37;
-  --accent-indigo: #243B6B;
-  --accent-purple: #7B5AA6;
-  --accent-green: #2A4D3E;
-  --accent-plum: #6E2B5B;
+  --accent-warm: #A2C5C3;
+
+  /* Hover colours */
+  --accent-hover: #D99AA5;
+  --accent-rose-hover: #D99AA5;
+  --accent-teal-hover: #BEDAD6;
+  --accent-steel-hover: #B0C3D3;
 
   /* Text */
-  --text-primary: #C4C7CC;
-  --text-secondary: #9BA3AB;
+  --text-primary: #FFFFFF;
+  --text-secondary: #E0E7EC;
 
   /* Borders */
-  --border: #4E525B;
+  --border: #71899E;
 
   /* Typography */
   --font-body: 'Inter', sans-serif;
 }
-
 
 
 /* =================================
