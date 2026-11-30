@@ -37,7 +37,7 @@
 }
 
 .nav-list a:hover {
-  color: var(--accent-light);
+  color: #E0A0AC;
 }
 
 /* HAMBURGER BUTTON */
@@ -83,7 +83,7 @@
 
 .menu-toggle:focus-visible,
 .nav-list a:focus-visible {
-  outline: 2px solid var(--accent-light);
+  outline: 2px solid var #E0A0AC;
   outline-offset: 4px;
 }
 
@@ -338,7 +338,7 @@ a:focus-visible {
 ================================= */
 
 .section-label {
-  color: var(--accent-light);
+  color: #E0A0AC;
   font-family: var(--font-body);
   font-size: 13px;
   font-weight: 600;
@@ -366,6 +366,7 @@ a:focus-visible {
 }
 
 .about h2 {
+  color: var(--text-primary);
   font-size: 34px;
   font-weight: 500;
   margin-bottom: 28px;
@@ -373,6 +374,7 @@ a:focus-visible {
 
 /* Exclude the label so it keeps the shared .section-label style */
 .about p:not(.section-label) {
+  color: var(--text-secondary);
   font-size: 16px;
   line-height: 1.85;
   margin-bottom: 22px;
@@ -423,7 +425,7 @@ a:focus-visible {
 
 .experience-date {
   padding-top: 10px;
-  color: var(--accent-light);
+  color: #E0A0AC;
   font-size: 13px;
   font-weight: 600;
   line-height: 1.6;
@@ -432,7 +434,7 @@ a:focus-visible {
 }
 
 .experience-period {
-  color: var(--accent-light);
+  color: #E0A0AC;
   font-size: 13px;
   font-weight: 600;
   line-height: 1.6;
@@ -475,9 +477,9 @@ a:focus-visible {
   height: 13px;
   margin-top: 11px;
   border-radius: 50%;
-  background: var(--accent);
+  background: #C17A89;
   border: 3px solid var(--background);
-  outline: 1px solid var(--accent);
+  outline: 1px solid #C17A89;
 }
 
 /* Company card */
@@ -492,7 +494,7 @@ a:focus-visible {
 }
 
 .experience-card:hover {
-  border-color: var(--accent);
+  border-color: #C17A89;
 }
 
 /* Company information */
@@ -555,7 +557,7 @@ a:focus-visible {
 }
 
 .role-type {
-  color: var(--accent-light);
+  color: #E0A0AC;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 1.5px;
@@ -601,7 +603,7 @@ a:focus-visible {
 }
 
 .achievements-label {
-  color: var(--accent-light);
+  color: #E0A0AC;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 1.5px;
@@ -616,7 +618,7 @@ a:focus-visible {
 
 .achievement-item {
   padding-left: 14px;
-  border-left: 2px solid var(--accent);
+  border-left: 2px solid #C17A89;
 }
 
 .achievement-item h5 {
@@ -1407,12 +1409,12 @@ a:focus-visible {
 ================================ */
 
 .projects-section {
-  padding: 100px 24px;
+  padding: 80px 24px;
   border-bottom: 1px solid var(--border);
 }
 
-.experience-section,
-.projects-section {
+.experience-section
+{
   padding-top: 80px;
   padding-bottom: 80px;
 }
@@ -1475,7 +1477,7 @@ a:focus-visible {
 }
 
 .project-card:hover {
-  border-color: var(--accent-green-hover);
+  border-color: var(--accent-light);
 }
 
 /* Card Header */
@@ -1508,27 +1510,27 @@ a:focus-visible {
 
 /* Status Variants */
 
+/* Status Variants */
+
 .status-in-progress {
-  border-color: var(--accent-amber);
-  color: var(--accent-amber);
+  border-color: #E0A0AC;
+  color: #F0B9C2;
 }
 
 .status-completed {
-  border-color: var(--accent-green);
-  color: #83B69A;
+  border-color: #A9D1C3;
+  color: #C2E5D9;
 }
 
 .status-on-hold {
-  border-color: var(--border);
-  color: var(--text-secondary);
+  border-color: #AEBBCB;
+  color: #D0D9E3;
 }
 
 .status-planned {
-  border-color: var(--accent-indigo);
-  color: #8FA8D8;
+  border-color: #B9B0DD;
+  color: #D2C9F0;
 }
-
-
 
 
 /* Card Content */
@@ -1587,7 +1589,7 @@ a:focus-visible {
 }
 
 .project-link:hover {
-  color: var(--accent-warm);
+  color: var(--accent-rose-hover);
 }
 
 .project-link-disabled {
@@ -1699,7 +1701,7 @@ a:focus-visible {
   width: 40px;
   height: 40px;
   flex-shrink: 0;
-  border: 1px solid var(--border);
+  border: 1px solid var(--accent-muted);
   color: var(--accent);
   font-size: 13px;
   font-weight: 600;
@@ -1707,8 +1709,8 @@ a:focus-visible {
 }
 
 .contact-link:hover .contact-link-icon {
-  border-color: var(--accent);
-  color: var(--accent-warm);
+  border-color: #E0A0AC;
+  color: #F0B9C2;
 }
 
 /* Link Information */
@@ -1739,6 +1741,7 @@ a:focus-visible {
 }
 
 .contact-link:hover .contact-link-arrow {
+  color: #F0B9C2;
   transform: translate(3px, -3px);
 }
 
@@ -1877,9 +1880,6 @@ a:focus-visible {
 }
 
 
-
-
-
 @media (max-width: 650px) {
   .hero-name-group {
     flex-direction: column;
@@ -1925,13 +1925,13 @@ a:focus-visible {
 }
 
 .footer-lily {
-  color: var(--accent-light);
+  color: #E0A0AC;
   font-size: 19px;
   line-height: 1;
 }
 
 .footer-divider {
-  color: var(--accent);
+  color: #C17A89;
   font-size: 14px;
 }
 

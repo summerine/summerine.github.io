@@ -80,15 +80,15 @@ const skillCategories = [
   {
     number: "07",
     title: "Platform Experience",
-    color: "#C17A89",
-    hoverColor: "#D99AA5",
+    color: "#A88BB9",
+    hoverColor: "#C1A9D0",
     tags: ["Web Applications", "Mobile Applications"],
   },
   {
     number: "08",
     title: "Soft Skills",
-    color: "#C17A89",
-    hoverColor: "#D99AA5",
+    color: "#A88BB9",
+    hoverColor: "#C1A9D0",
     tags: [
       "Adaptability",
       "Cross-team Collaboration",
@@ -103,8 +103,8 @@ const skillCategories = [
   {
     number: "09",
     title: "Languages",
-    color: "#C17A89",
-    hoverColor: "#D99AA5",
+    color: "#A88BB9",
+    hoverColor: "#C1A9D0",
     tags: ["Bahasa Indonesia (Indonesian) (Native Proficiency)", "English (Professional Working Proficiency"],
   },
 ];
