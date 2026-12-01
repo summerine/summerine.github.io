@@ -12,7 +12,7 @@ const skillCategories = [
       "Functional Testing",
       "Manual Testing",
       "Regression Testing",
-      "Re-testing",
+      "Retesting",
       "Smoke Testing",
       "Sanity Testing",
       "User Acceptance Testing (UAT)",
@@ -31,7 +31,7 @@ const skillCategories = [
       "Google Sheets",
       "JIRA",
       "Postman",
-      "QMetry (Test Management",
+      "QMetry (Test Management)",
       "Swagger"
     ],
   },
@@ -53,6 +53,7 @@ const skillCategories = [
     color: "#91B8B8",
     hoverColor: "#BEDAD6",
     tags: [
+      "Bug Reporting",
       "Test Cases",
       "Test Plans",
       "Test Reports",
@@ -69,7 +70,7 @@ const skillCategories = [
   },
   {
     number: "06",
-    title: "Domain Knowledge",
+    title: "Industry Knowledge",
     color: "#91B8B8",
     hoverColor: "#BEDAD6",
     tags: [
