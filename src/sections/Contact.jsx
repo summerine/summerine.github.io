@@ -19,7 +19,7 @@ function Contact() {
 
           <a
             className="contact-link"
-            href="https://www.linkedin.com/in/indri-p-bb6a96152/"
+            href="https://www.linkedin.com/in/indri-p-r/"
             target="_blank"
             rel="noopener noreferrer"
           >
