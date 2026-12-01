@@ -17,7 +17,7 @@ Currently, I am developing my test automation skills through **Playwright, Pytho
 Explore my portfolio for personal projects, testing exercises, and ongoing learning intiatives.
 
 ## Contact
-- **LinkedIn:** [Indri Puspita Rini](https://www.linkedin.com/in/indri-p-bb6a96152/)
+- **LinkedIn:** [Indri Puspita Rini](https://www.linkedin.com/in/indri-p-r/)
 
 ---
 
