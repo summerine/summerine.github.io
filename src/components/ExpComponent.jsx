@@ -122,7 +122,7 @@ const companies = [
   },
    {
     name: "PT. Vodjo Teknologi Indonesia",
-    description: "Software Ecosystem Company",
+    description: "Software House and Digital Agency Company",
     period: "May 2021 – November 2021",
     tenure: "6 months",
     details: ["Contract", "Remote"],
